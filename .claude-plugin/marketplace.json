@@ -14,6 +14,11 @@
       "name": "token-weather",
       "source": "./plugins/token-weather",
       "description": "A live forecast of the context window, shown above the prompt"
+    },
+    {
+      "name": "fireside-1957",
+      "source": "./plugins/fireside-1957",
+      "description": "A slow, old-record Christmas look for dark mode: midnight blue, falling snow, string lights, a snowman and a sleigh"
     }
   ]
 }
