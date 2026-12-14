@@ -81,7 +81,7 @@ export const register: Register = on => {
       set = await $.theme.set(LOOK)
     }
 
-    if (!set.isDrawn) {
+    if (!set.isDrawn && set.requestId === undefined) {
       $.ui.status(set.reason)
     }
 
